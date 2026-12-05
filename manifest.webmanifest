@@ -1,0 +1,26 @@
+{
+  "name": "RespiZen — Cohérence Cardiaque",
+  "short_name": "RespiZen",
+  "description": "Application zen de cohérence cardiaque pour apaiser le stress et baisser la tension avec cloches tibétaines.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050d1a",
+  "theme_color": "#0a1c2e",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
